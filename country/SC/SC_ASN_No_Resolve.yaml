@@ -1,43 +1,46 @@
 # SC 的 ASN 信息
-# 最后更新： CST 2026-12-07 07:29:45
-# ASN: 67
+# 最后更新： CST 2026-12-08 13:31:28
+# ASN: 68
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
   - IP-ASN,206264,no-resolve
+  - IP-ASN,202425,no-resolve
+  - IP-ASN,213438,no-resolve
   - IP-ASN,213373,no-resolve
   - IP-ASN,60326,no-resolve
-  - IP-ASN,213438,no-resolve
-  - IP-ASN,202425,no-resolve
   - IP-ASN,36958,no-resolve
-  - IP-ASN,202959,no-resolve
+  - IP-ASN,37518,no-resolve
   - IP-ASN,37740,no-resolve
+  - IP-ASN,202959,no-resolve
   - IP-ASN,36902,no-resolve
   - IP-ASN,201744,no-resolve
-  - IP-ASN,42745,no-resolve
   - IP-ASN,216213,no-resolve
+  - IP-ASN,219229,no-resolve
+  - IP-ASN,207616,no-resolve
+  - IP-ASN,197170,no-resolve
   - IP-ASN,44372,no-resolve
   - IP-ASN,43180,no-resolve
-  - IP-ASN,207616,no-resolve
+  - IP-ASN,42745,no-resolve
   - IP-ASN,328543,no-resolve
   - IP-ASN,328383,no-resolve
-  - IP-ASN,209101,no-resolve
-  - IP-ASN,202492,no-resolve
+  - IP-ASN,208220,no-resolve
   - IP-ASN,133772,no-resolve
   - IP-ASN,60039,no-resolve
+  - IP-ASN,37343,no-resolve
   - IP-ASN,327861,no-resolve
   - IP-ASN,209272,no-resolve
+  - IP-ASN,209101,no-resolve
   - IP-ASN,204615,no-resolve
+  - IP-ASN,202492,no-resolve
+  - IP-ASN,202412,no-resolve
   - IP-ASN,201118,no-resolve
-  - IP-ASN,197170,no-resolve
   - IP-ASN,63119,no-resolve
   - IP-ASN,57972,no-resolve
   - IP-ASN,46805,no-resolve
-  - IP-ASN,328703,no-resolve
+  - IP-ASN,34046,no-resolve
   - IP-ASN,209132,no-resolve
-  - IP-ASN,208220,no-resolve
   - IP-ASN,203429,no-resolve
-  - IP-ASN,202412,no-resolve
   - IP-ASN,200195,no-resolve
   - IP-ASN,199834,no-resolve
   - IP-ASN,198738,no-resolve
@@ -48,12 +51,11 @@ payload:
   - IP-ASN,44893,no-resolve
   - IP-ASN,42375,no-resolve
   - IP-ASN,41411,no-resolve
+  - IP-ASN,403005,no-resolve
   - IP-ASN,37707,no-resolve
-  - IP-ASN,37518,no-resolve
-  - IP-ASN,37343,no-resolve
   - IP-ASN,36867,no-resolve
-  - IP-ASN,34046,no-resolve
   - IP-ASN,329225,no-resolve
+  - IP-ASN,328703,no-resolve
   - IP-ASN,218951,no-resolve
   - IP-ASN,216206,no-resolve
   - IP-ASN,211922,no-resolve
@@ -70,4 +72,3 @@ payload:
   - IP-ASN,51711,no-resolve
   - IP-ASN,49111,no-resolve
   - IP-ASN,47464,no-resolve
-  - IP-ASN,219229,no-resolve

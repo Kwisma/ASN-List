@@ -1,11 +1,12 @@
 # OM 的 ASN 信息
-# 最后更新： CST 2026-12-07 07:31:27
+# 最后更新： CST 2026-12-08 13:31:32
 # ASN: 17
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
   - IP-ASN,50010,no-resolve
   - IP-ASN,214982,no-resolve
+  - IP-ASN,212661,no-resolve
   - IP-ASN,28885,no-resolve
   - IP-ASN,206350,no-resolve
   - IP-ASN,204170,no-resolve
@@ -14,7 +15,6 @@ payload:
   - IP-ASN,201684,no-resolve
   - IP-ASN,15679,no-resolve
   - IP-ASN,215807,no-resolve
-  - IP-ASN,212661,no-resolve
   - IP-ASN,210962,no-resolve
   - IP-ASN,209576,no-resolve
   - IP-ASN,207865,no-resolve
