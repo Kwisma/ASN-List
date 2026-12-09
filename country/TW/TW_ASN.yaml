@@ -1,6 +1,6 @@
 # TW 的 ASN 信息
-# 最后更新： CST 2026-12-08 13:31:20
-# ASN: 312
+# 最后更新： CST 2026-12-09 10:38:59
+# ASN: 313
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -14,10 +14,10 @@ payload:
   - IP-ASN,9924
   - IP-ASN,18041
   - IP-ASN,45250
+  - IP-ASN,213428
   - IP-ASN,4780
   - IP-ASN,9264
   - IP-ASN,18046
-  - IP-ASN,213428
   - IP-ASN,142005
   - IP-ASN,208223
   - IP-ASN,203843
@@ -87,7 +87,6 @@ payload:
   - IP-ASN,7536
   - IP-ASN,38845
   - IP-ASN,17716
-  - IP-ASN,152611
   - IP-ASN,150137
   - IP-ASN,7533
   - IP-ASN,38853
@@ -105,7 +104,9 @@ payload:
   - IP-ASN,38843
   - IP-ASN,18183
   - IP-ASN,18180
+  - IP-ASN,152611
   - IP-ASN,150771
+  - IP-ASN,150767
   - IP-ASN,131636
   - IP-ASN,9916
   - IP-ASN,63910
@@ -114,8 +115,6 @@ payload:
   - IP-ASN,24158
   - IP-ASN,18181
   - IP-ASN,18047
-  - IP-ASN,150767
-  - IP-ASN,131651
   - IP-ASN,131646
   - IP-ASN,131617
   - IP-ASN,131599
@@ -135,6 +134,7 @@ payload:
   - IP-ASN,17711
   - IP-ASN,150770
   - IP-ASN,131660
+  - IP-ASN,131651
   - IP-ASN,131628
   - IP-ASN,131593
   - IP-ASN,131588
@@ -303,6 +303,7 @@ payload:
   - IP-ASN,205013
   - IP-ASN,204677
   - IP-ASN,203405
+  - IP-ASN,202881
   - IP-ASN,202820
   - IP-ASN,201943
   - IP-ASN,199203
