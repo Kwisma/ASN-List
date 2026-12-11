@@ -1,12 +1,12 @@
 # MD 的 ASN 信息
-# 最后更新： CST 2026-12-10 14:53:47
-# ASN: 138
+# 最后更新： CST 2026-12-11 16:49:31
+# ASN: 139
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
   - IP-ASN,60602,no-resolve
-  - IP-ASN,1547,no-resolve
   - IP-ASN,8926,no-resolve
+  - IP-ASN,1547,no-resolve
   - IP-ASN,25454,no-resolve
   - IP-ASN,39279,no-resolve
   - IP-ASN,25455,no-resolve
@@ -39,7 +39,6 @@ payload:
   - IP-ASN,209331,no-resolve
   - IP-ASN,202966,no-resolve
   - IP-ASN,64453,no-resolve
-  - IP-ASN,62232,no-resolve
   - IP-ASN,62071,no-resolve
   - IP-ASN,61334,no-resolve
   - IP-ASN,61077,no-resolve
@@ -75,6 +74,7 @@ payload:
   - IP-ASN,8474,no-resolve
   - IP-ASN,62337,no-resolve
   - IP-ASN,62281,no-resolve
+  - IP-ASN,62232,no-resolve
   - IP-ASN,62154,no-resolve
   - IP-ASN,61208,no-resolve
   - IP-ASN,57776,no-resolve
@@ -141,4 +141,5 @@ payload:
   - IP-ASN,199417,no-resolve
   - IP-ASN,12450,no-resolve
   - IP-ASN,219488,no-resolve
+  - IP-ASN,217870,no-resolve
   - IP-ASN,205884,no-resolve

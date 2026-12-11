@@ -1,6 +1,6 @@
 # CN 的 ASN 信息
-# 最后更新： CST 2026-12-10 14:50:53
-# ASN: 5266
+# 最后更新： CST 2026-12-11 16:47:28
+# ASN: 5267
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
@@ -44,9 +44,9 @@ payload:
   - IP-ASN,24490,no-resolve
   - IP-ASN,23724,no-resolve
   - IP-ASN,137995,no-resolve
-  - IP-ASN,55996,no-resolve
   - IP-ASN,55990,no-resolve
   - IP-ASN,4811,no-resolve
+  - IP-ASN,55996,no-resolve
   - IP-ASN,137718,no-resolve
   - IP-ASN,38365,no-resolve
   - IP-ASN,58466,no-resolve
@@ -65,7 +65,6 @@ payload:
   - IP-ASN,56041,no-resolve
   - IP-ASN,45079,no-resolve
   - IP-ASN,24489,no-resolve
-  - IP-ASN,201674,no-resolve
   - IP-ASN,154648,no-resolve
   - IP-ASN,9814,no-resolve
   - IP-ASN,63648,no-resolve
@@ -92,7 +91,9 @@ payload:
   - IP-ASN,23848,no-resolve
   - IP-ASN,23844,no-resolve
   - IP-ASN,23650,no-resolve
+  - IP-ASN,219289,no-resolve
   - IP-ASN,210352,no-resolve
+  - IP-ASN,201674,no-resolve
   - IP-ASN,17622,no-resolve
   - IP-ASN,17428,no-resolve
   - IP-ASN,136237,no-resolve
@@ -113,12 +114,10 @@ payload:
   - IP-ASN,38375,no-resolve
   - IP-ASN,38019,no-resolve
   - IP-ASN,37965,no-resolve
-  - IP-ASN,219289,no-resolve
   - IP-ASN,204211,no-resolve
   - IP-ASN,152672,no-resolve
   - IP-ASN,151397,no-resolve
   - IP-ASN,140726,no-resolve
-  - IP-ASN,139874,no-resolve
   - IP-ASN,139721,no-resolve
   - IP-ASN,139148,no-resolve
   - IP-ASN,137801,no-resolve
@@ -146,7 +145,6 @@ payload:
   - IP-ASN,24139,no-resolve
   - IP-ASN,23853,no-resolve
   - IP-ASN,23771,no-resolve
-  - IP-ASN,219300,no-resolve
   - IP-ASN,219210,no-resolve
   - IP-ASN,199392,no-resolve
   - IP-ASN,18241,no-resolve
@@ -156,7 +154,6 @@ payload:
   - IP-ASN,17429,no-resolve
   - IP-ASN,151313,no-resolve
   - IP-ASN,151300,no-resolve
-  - IP-ASN,146814,no-resolve
   - IP-ASN,142433,no-resolve
   - IP-ASN,141425,no-resolve
   - IP-ASN,139177,no-resolve
@@ -224,6 +221,7 @@ payload:
   - IP-ASN,24141,no-resolve
   - IP-ASN,23852,no-resolve
   - IP-ASN,23841,no-resolve
+  - IP-ASN,219300,no-resolve
   - IP-ASN,218668,no-resolve
   - IP-ASN,214899,no-resolve
   - IP-ASN,214575,no-resolve
@@ -232,7 +230,6 @@ payload:
   - IP-ASN,209306,no-resolve
   - IP-ASN,203991,no-resolve
   - IP-ASN,202335,no-resolve
-  - IP-ASN,199310,no-resolve
   - IP-ASN,18239,no-resolve
   - IP-ASN,17969,no-resolve
   - IP-ASN,17964,no-resolve
@@ -249,6 +246,7 @@ payload:
   - IP-ASN,148981,no-resolve
   - IP-ASN,146842,no-resolve
   - IP-ASN,146817,no-resolve
+  - IP-ASN,146814,no-resolve
   - IP-ASN,146812,no-resolve
   - IP-ASN,141679,no-resolve
   - IP-ASN,140903,no-resolve
@@ -259,6 +257,7 @@ payload:
   - IP-ASN,140330,no-resolve
   - IP-ASN,140292,no-resolve
   - IP-ASN,140061,no-resolve
+  - IP-ASN,139874,no-resolve
   - IP-ASN,139203,no-resolve
   - IP-ASN,139179,no-resolve
   - IP-ASN,139110,no-resolve
@@ -281,7 +280,6 @@ payload:
   - IP-ASN,133119,no-resolve
   - IP-ASN,132225,no-resolve
   - IP-ASN,131578,no-resolve
-  - IP-ASN,131539,no-resolve
   - IP-ASN,131516,no-resolve
   - IP-ASN,131285,no-resolve
   - IP-ASN,9803,no-resolve
@@ -475,6 +473,7 @@ payload:
   - IP-ASN,131568,no-resolve
   - IP-ASN,131562,no-resolve
   - IP-ASN,131558,no-resolve
+  - IP-ASN,131539,no-resolve
   - IP-ASN,131536,no-resolve
   - IP-ASN,131519,no-resolve
   - IP-ASN,131506,no-resolve
@@ -587,6 +586,7 @@ payload:
   - IP-ASN,205152,no-resolve
   - IP-ASN,203309,no-resolve
   - IP-ASN,203236,no-resolve
+  - IP-ASN,199310,no-resolve
   - IP-ASN,198588,no-resolve
   - IP-ASN,18257,no-resolve
   - IP-ASN,18244,no-resolve
@@ -766,6 +766,7 @@ payload:
   - IP-ASN,217954,no-resolve
   - IP-ASN,217946,no-resolve
   - IP-ASN,217907,no-resolve
+  - IP-ASN,217849,no-resolve
   - IP-ASN,216299,no-resolve
   - IP-ASN,216173,no-resolve
   - IP-ASN,216100,no-resolve

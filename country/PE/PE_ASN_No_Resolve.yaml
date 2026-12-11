@@ -1,5 +1,5 @@
 # PE 的 ASN 信息
-# 最后更新： CST 2026-12-10 14:53:47
+# 最后更新： CST 2026-12-11 16:49:32
 # ASN: 203
 # 由 Kwisma 制作，保留所有权利。
 
@@ -31,18 +31,19 @@ payload:
   - IP-ASN,263185,no-resolve
   - IP-ASN,22411,no-resolve
   - IP-ASN,267831,no-resolve
-  - IP-ASN,272106,no-resolve
+  - IP-ASN,263681,no-resolve
   - IP-ASN,271835,no-resolve
   - IP-ASN,266716,no-resolve
   - IP-ASN,262182,no-resolve
   - IP-ASN,273026,no-resolve
+  - IP-ASN,272106,no-resolve
   - IP-ASN,272004,no-resolve
   - IP-ASN,271868,no-resolve
-  - IP-ASN,263229,no-resolve
   - IP-ASN,273934,no-resolve
   - IP-ASN,272059,no-resolve
   - IP-ASN,270082,no-resolve
   - IP-ASN,269843,no-resolve
+  - IP-ASN,263229,no-resolve
   - IP-ASN,273914,no-resolve
   - IP-ASN,272979,no-resolve
   - IP-ASN,270012,no-resolve
@@ -52,7 +53,6 @@ payload:
   - IP-ASN,273000,no-resolve
   - IP-ASN,272801,no-resolve
   - IP-ASN,270007,no-resolve
-  - IP-ASN,263681,no-resolve
   - IP-ASN,273881,no-resolve
   - IP-ASN,267749,no-resolve
   - IP-ASN,274116,no-resolve
@@ -95,10 +95,8 @@ payload:
   - IP-ASN,274113,no-resolve
   - IP-ASN,274076,no-resolve
   - IP-ASN,274066,no-resolve
-  - IP-ASN,274031,no-resolve
   - IP-ASN,273985,no-resolve
   - IP-ASN,273983,no-resolve
-  - IP-ASN,273968,no-resolve
   - IP-ASN,273895,no-resolve
   - IP-ASN,273209,no-resolve
   - IP-ASN,273193,no-resolve
@@ -132,7 +130,6 @@ payload:
   - IP-ASN,266722,no-resolve
   - IP-ASN,265869,no-resolve
   - IP-ASN,263224,no-resolve
-  - IP-ASN,19180,no-resolve
   - IP-ASN,64155,no-resolve
   - IP-ASN,61485,no-resolve
   - IP-ASN,52278,no-resolve
@@ -153,7 +150,9 @@ payload:
   - IP-ASN,274174,no-resolve
   - IP-ASN,274145,no-resolve
   - IP-ASN,274131,no-resolve
+  - IP-ASN,274031,no-resolve
   - IP-ASN,274029,no-resolve
+  - IP-ASN,273968,no-resolve
   - IP-ASN,273935,no-resolve
   - IP-ASN,273882,no-resolve
   - IP-ASN,273869,no-resolve
@@ -192,6 +191,7 @@ payload:
   - IP-ASN,267742,no-resolve
   - IP-ASN,265794,no-resolve
   - IP-ASN,265785,no-resolve
+  - IP-ASN,19180,no-resolve
   - IP-ASN,15125,no-resolve
   - IP-ASN,274962,no-resolve
   - IP-ASN,274915,no-resolve
