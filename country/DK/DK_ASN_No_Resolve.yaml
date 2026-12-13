@@ -1,5 +1,5 @@
 # DK 的 ASN 信息
-# 最后更新： CST 2026-12-11 16:49:25
+# 最后更新： CST 2026-12-13 14:44:06
 # ASN: 357
 # 由 Kwisma 制作，保留所有权利。
 
@@ -18,10 +18,10 @@ payload:
   - IP-ASN,197301,no-resolve
   - IP-ASN,20681,no-resolve
   - IP-ASN,9158,no-resolve
-  - IP-ASN,9120,no-resolve
   - IP-ASN,198622,no-resolve
-  - IP-ASN,204151,no-resolve
+  - IP-ASN,9120,no-resolve
   - IP-ASN,49362,no-resolve
+  - IP-ASN,204151,no-resolve
   - IP-ASN,44134,no-resolve
   - IP-ASN,209528,no-resolve
   - IP-ASN,60111,no-resolve
@@ -119,8 +119,6 @@ payload:
   - IP-ASN,218723,no-resolve
   - IP-ASN,216433,no-resolve
   - IP-ASN,216393,no-resolve
-  - IP-ASN,215541,no-resolve
-  - IP-ASN,214781,no-resolve
   - IP-ASN,214233,no-resolve
   - IP-ASN,213214,no-resolve
   - IP-ASN,213066,no-resolve
@@ -254,11 +252,13 @@ payload:
   - IP-ASN,219546,no-resolve
   - IP-ASN,216313,no-resolve
   - IP-ASN,215874,no-resolve
+  - IP-ASN,215541,no-resolve
   - IP-ASN,215054,no-resolve
   - IP-ASN,215052,no-resolve
   - IP-ASN,214980,no-resolve
   - IP-ASN,214904,no-resolve
   - IP-ASN,214902,no-resolve
+  - IP-ASN,214781,no-resolve
   - IP-ASN,213693,no-resolve
   - IP-ASN,213032,no-resolve
   - IP-ASN,212736,no-resolve
