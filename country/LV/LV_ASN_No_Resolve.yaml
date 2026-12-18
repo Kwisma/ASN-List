@@ -1,5 +1,5 @@
 # LV 的 ASN 信息
-# 最后更新： CST 2026-12-18 04:45:57
+# 最后更新： CST 2026-12-19 05:08:04
 # ASN: 274
 # 由 Kwisma 制作，保留所有权利。
 
@@ -12,30 +12,31 @@ payload:
   - IP-ASN,212911,no-resolve
   - IP-ASN,209018,no-resolve
   - IP-ASN,2588,no-resolve
-  - IP-ASN,24589,no-resolve
   - IP-ASN,8194,no-resolve
+  - IP-ASN,24589,no-resolve
+  - IP-ASN,199103,no-resolve
   - IP-ASN,31059,no-resolve
   - IP-ASN,5518,no-resolve
-  - IP-ASN,199103,no-resolve
   - IP-ASN,5538,no-resolve
   - IP-ASN,24651,no-resolve
   - IP-ASN,8285,no-resolve
   - IP-ASN,58269,no-resolve
+  - IP-ASN,12847,no-resolve
   - IP-ASN,43513,no-resolve
   - IP-ASN,35407,no-resolve
-  - IP-ASN,12847,no-resolve
   - IP-ASN,34073,no-resolve
   - IP-ASN,211381,no-resolve
   - IP-ASN,29600,no-resolve
-  - IP-ASN,219443,no-resolve
   - IP-ASN,215373,no-resolve
   - IP-ASN,20910,no-resolve
   - IP-ASN,52173,no-resolve
   - IP-ASN,51955,no-resolve
+  - IP-ASN,219443,no-resolve
   - IP-ASN,47485,no-resolve
   - IP-ASN,43317,no-resolve
   - IP-ASN,39900,no-resolve
   - IP-ASN,218731,no-resolve
+  - IP-ASN,202221,no-resolve
   - IP-ASN,201269,no-resolve
   - IP-ASN,6747,no-resolve
   - IP-ASN,60066,no-resolve
@@ -43,22 +44,22 @@ payload:
   - IP-ASN,41898,no-resolve
   - IP-ASN,39845,no-resolve
   - IP-ASN,217996,no-resolve
+  - IP-ASN,213166,no-resolve
   - IP-ASN,210895,no-resolve
   - IP-ASN,207066,no-resolve
   - IP-ASN,203866,no-resolve
-  - IP-ASN,202221,no-resolve
   - IP-ASN,15721,no-resolve
   - IP-ASN,61127,no-resolve
   - IP-ASN,52048,no-resolve
   - IP-ASN,51548,no-resolve
   - IP-ASN,51338,no-resolve
   - IP-ASN,43028,no-resolve
+  - IP-ASN,42078,no-resolve
   - IP-ASN,41726,no-resolve
   - IP-ASN,41563,no-resolve
   - IP-ASN,218884,no-resolve
   - IP-ASN,218148,no-resolve
-  - IP-ASN,213166,no-resolve
-  - IP-ASN,210668,no-resolve
+  - IP-ASN,210130,no-resolve
   - IP-ASN,206902,no-resolve
   - IP-ASN,206600,no-resolve
   - IP-ASN,203339,no-resolve
@@ -78,8 +79,8 @@ payload:
   - IP-ASN,51249,no-resolve
   - IP-ASN,50893,no-resolve
   - IP-ASN,49549,no-resolve
+  - IP-ASN,47371,no-resolve
   - IP-ASN,43104,no-resolve
-  - IP-ASN,42078,no-resolve
   - IP-ASN,41679,no-resolve
   - IP-ASN,41424,no-resolve
   - IP-ASN,35373,no-resolve
@@ -92,6 +93,7 @@ payload:
   - IP-ASN,218527,no-resolve
   - IP-ASN,218149,no-resolve
   - IP-ASN,218147,no-resolve
+  - IP-ASN,217869,no-resolve
   - IP-ASN,215712,no-resolve
   - IP-ASN,215537,no-resolve
   - IP-ASN,215324,no-resolve
@@ -101,13 +103,13 @@ payload:
   - IP-ASN,211838,no-resolve
   - IP-ASN,210886,no-resolve
   - IP-ASN,210817,no-resolve
+  - IP-ASN,210668,no-resolve
   - IP-ASN,21061,no-resolve
-  - IP-ASN,210130,no-resolve
   - IP-ASN,208995,no-resolve
   - IP-ASN,206541,no-resolve
   - IP-ASN,205680,no-resolve
+  - IP-ASN,205370,no-resolve
   - IP-ASN,20509,no-resolve
-  - IP-ASN,201861,no-resolve
   - IP-ASN,199577,no-resolve
   - IP-ASN,199558,no-resolve
   - IP-ASN,199529,no-resolve
@@ -150,13 +152,11 @@ payload:
   - IP-ASN,47922,no-resolve
   - IP-ASN,47814,no-resolve
   - IP-ASN,47499,no-resolve
-  - IP-ASN,47371,no-resolve
   - IP-ASN,47284,no-resolve
   - IP-ASN,44698,no-resolve
   - IP-ASN,44624,no-resolve
   - IP-ASN,44575,no-resolve
   - IP-ASN,44483,no-resolve
-  - IP-ASN,44441,no-resolve
   - IP-ASN,44105,no-resolve
   - IP-ASN,43956,no-resolve
   - IP-ASN,43877,no-resolve
@@ -199,7 +199,6 @@ payload:
   - IP-ASN,218085,no-resolve
   - IP-ASN,218080,no-resolve
   - IP-ASN,218026,no-resolve
-  - IP-ASN,217869,no-resolve
   - IP-ASN,216464,no-resolve
   - IP-ASN,215702,no-resolve
   - IP-ASN,215329,no-resolve
@@ -211,6 +210,7 @@ payload:
   - IP-ASN,212717,no-resolve
   - IP-ASN,212676,no-resolve
   - IP-ASN,212496,no-resolve
+  - IP-ASN,212451,no-resolve
   - IP-ASN,211885,no-resolve
   - IP-ASN,211527,no-resolve
   - IP-ASN,211424,no-resolve
@@ -234,7 +234,6 @@ payload:
   - IP-ASN,205821,no-resolve
   - IP-ASN,205625,no-resolve
   - IP-ASN,20548,no-resolve
-  - IP-ASN,205370,no-resolve
   - IP-ASN,205045,no-resolve
   - IP-ASN,204391,no-resolve
   - IP-ASN,204380,no-resolve
@@ -249,6 +248,7 @@ payload:
   - IP-ASN,202280,no-resolve
   - IP-ASN,202071,no-resolve
   - IP-ASN,201897,no-resolve
+  - IP-ASN,201861,no-resolve
   - IP-ASN,201716,no-resolve
   - IP-ASN,201673,no-resolve
   - IP-ASN,201574,no-resolve
