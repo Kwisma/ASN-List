@@ -1,12 +1,12 @@
 # AM 的 ASN 信息
-# 最后更新： CST 2026-12-26 05:52:18
+# 最后更新： CST 2026-12-27 04:27:36
 # ASN: 140
 # 由 Kwisma 制作，保留所有权利。
 
 payload:
   - IP-ASN,8932,no-resolve
-  - IP-ASN,49800,no-resolve
   - IP-ASN,12297,no-resolve
+  - IP-ASN,49800,no-resolve
   - IP-ASN,43733,no-resolve
   - IP-ASN,214729,no-resolve
   - IP-ASN,215102,no-resolve
@@ -34,7 +34,6 @@ payload:
   - IP-ASN,42688,no-resolve
   - IP-ASN,42031,no-resolve
   - IP-ASN,39863,no-resolve
-  - IP-ASN,218847,no-resolve
   - IP-ASN,210131,no-resolve
   - IP-ASN,207810,no-resolve
   - IP-ASN,206783,no-resolve
@@ -50,6 +49,7 @@ payload:
   - IP-ASN,47975,no-resolve
   - IP-ASN,44153,no-resolve
   - IP-ASN,219028,no-resolve
+  - IP-ASN,218847,no-resolve
   - IP-ASN,218702,no-resolve
   - IP-ASN,217965,no-resolve
   - IP-ASN,216400,no-resolve
@@ -63,11 +63,9 @@ payload:
   - IP-ASN,214198,no-resolve
   - IP-ASN,213134,no-resolve
   - IP-ASN,212898,no-resolve
-  - IP-ASN,212505,no-resolve
   - IP-ASN,212183,no-resolve
   - IP-ASN,211704,no-resolve
   - IP-ASN,210520,no-resolve
-  - IP-ASN,210381,no-resolve
   - IP-ASN,209778,no-resolve
   - IP-ASN,209262,no-resolve
   - IP-ASN,209176,no-resolve
@@ -117,10 +115,12 @@ payload:
   - IP-ASN,215421,no-resolve
   - IP-ASN,214869,no-resolve
   - IP-ASN,213827,no-resolve
+  - IP-ASN,212505,no-resolve
   - IP-ASN,211944,no-resolve
   - IP-ASN,211092,no-resolve
   - IP-ASN,21104,no-resolve
   - IP-ASN,210677,no-resolve
+  - IP-ASN,210381,no-resolve
   - IP-ASN,210315,no-resolve
   - IP-ASN,208081,no-resolve
   - IP-ASN,207991,no-resolve
